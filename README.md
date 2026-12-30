@@ -6,10 +6,29 @@
 
 <h1 align="center">📩 WhatsApp Command Channel</h1>
 
+Use your own WhatsApp self-chat to ask a question and read a reply from an assistant on your computer. A local inbox and outbox let you see where each message went.
+
+## Where did my message go?
+
+Trace this fictional request “Turn apples, tea and rice into a shopping checklist.” The command center reads the text from the inbox and queues the assistant’s answer for your phone. In acknowledgement mode you would see a receipt containing the request, with no checklist generated.
+
+- **Capture a quick idea** — Ask the assistant to turn a short note into three agenda items you can read on your phone.
+- **Diagnose a missing reply** — Follow a sample message from the inbox to the outgoing queue to distinguish a missing response from a delivery issue.
+
+> [!TIP]
+> Read the [message flow diagram](docs/architecture.md) and trace the shopping-list example on paper. This takes no connection or live message.
+
+A queued reply still needs a connected computer for delivery. An assistant with tools can act on your machine, so review its permissions before considering live use.
+
+<details>
+<summary><strong>Technical overview</strong></summary>
+
 <p align="center">
   <b>Turn your own WhatsApp into a command center for Claude — text it, and Claude does the work and texts back.</b><br>
   <sub>A tiny, self-hosted bridge over the open WhatsApp Web protocol. Message yourself and the command center hands it to Claude — running as a real agent with tools via the <code>claude</code> CLI and <b>your own Claude login</b> — then sends the answer back. One socket, file-based inbox/outbox, pair once with your number. No business API, no third-party server, <b>no API key</b>. The same Claude you already use at the terminal; the bridge itself is $0.</sub>
 </p>
+
+</details>
 
 <p align="center">
 <img src="https://img.shields.io/badge/license-MIT-25D366" alt="MIT">
