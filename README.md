@@ -20,6 +20,18 @@ Trace this fictional request “Turn apples, tea and rice into a shopping checkl
 
 A queued reply still needs a connected computer for delivery. An assistant with tools can act on your machine, so review its permissions before considering live use.
 
+## Where did the reply to a voice-of-customer note stop?
+
+Forwarding text between a phone and a desktop chat by hand is straightforward until the desktop disconnects. A missing reply gives few clues about which step completed.
+
+**Worked example** — Walk through a fictional self-chat message asking for two headings from “late parcels and unclear tracking.” Use the local queue layout to trace one incoming job and its outgoing answer. If both headings appear in the outbox but the phone has no reply, check delivery before rerunning the assistant.
+
+**What you gain** — The boundary between producing an answer and sending it gives you a practical place to diagnose delays. Check the same job through each stage to avoid duplicate work.
+
+**When to keep it simple** — Use the ordinary mobile chat for a one-off note. The bridge requires a connected host, and queued content needs the same privacy care as the original message.
+
+[Compare related tools](../../../genesis-suite/blob/codex/initial-release/TOOLS.md) · [Test against your current workflow](../../../genesis-suite/blob/codex/initial-release/WORKFLOWS.md)
+
 <details>
 <summary><strong>Technical overview</strong></summary>
 
